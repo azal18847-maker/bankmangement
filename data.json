@@ -1,0 +1,38 @@
+[
+  {
+    "name": "azal",
+    "age": 18,
+    "Phone": 9090909,
+    "email": "azal",
+    "Pin": 7894,
+    "accountNo.": "&9et78",
+    "balance": 4444
+  },
+  {
+    "name": "mayurgaukhede",
+    "age": 20,
+    "Phone": 9183039116,
+    "email": "mayurgaurkhede@gmail.com",
+    "Pin": 2244,
+    "accountNo.": "S3*U07",
+    "balance": 25000
+  },
+  {
+    "name": "Azal Jain",
+    "age": 18,
+    "Phone": 9198470636,
+    "email": "azaljain555@gmail.com",
+    "Pin": 1589,
+    "accountNo.": "6s*4W4",
+    "balance": 0
+  },
+  {
+    "name": "Azal Jain",
+    "age": 98,
+    "Phone": 9198470636,
+    "email": "azaljain555@gmail.com",
+    "Pin": 1234,
+    "accountNo.": "*7hk72",
+    "balance": 0
+  }
+]
